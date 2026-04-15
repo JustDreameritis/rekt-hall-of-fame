@@ -1,0 +1,90 @@
+[
+  {
+    "name": "@diamond_hands_dave",
+    "amount": 847000,
+    "currency": "USD",
+    "asset": "LUNA",
+    "year": 2022,
+    "story": "Believed in algorithmic stables. Bought the dip at $50, $30, $10, $1, $0.01. Kept buying. It kept dipping. Now I have 47 million LUNA worth $12.",
+    "lesson": "If the founder is tweeting 'deploy more capital', run.",
+    "badge": "💀",
+    "proof": null
+  },
+  {
+    "name": "@ser_i_bought_the_top",
+    "amount": 234500,
+    "currency": "USD",
+    "asset": "3x ETH Long",
+    "year": 2022,
+    "story": "Opened 3x long at $4,800. 'ETH to $10k was inevitable.' Got liquidated at $2,400. The exact bottom. It pumped right after.",
+    "lesson": "Leverage is a tool for losing money faster.",
+    "badge": "🔥",
+    "proof": null
+  },
+  {
+    "name": "@NotFinancialAdvice",
+    "amount": 156000,
+    "currency": "USD",
+    "asset": "FTT",
+    "year": 2022,
+    "story": "Had 6 figures on FTX. Saw the Binance tweets. Thought 'FUD'. Went to sleep. Woke up to Chapter 11.",
+    "lesson": "Not your keys, not your coins. Actually mean it.",
+    "badge": "🏦",
+    "proof": null
+  },
+  {
+    "name": "@anon_degen_42",
+    "amount": 89000,
+    "currency": "USD",
+    "asset": "100x BTC Long",
+    "year": 2021,
+    "story": "100x long because 'Bitcoin never goes down in bull market.' Elon tweeted something about environment. Liquidated in 4 minutes.",
+    "lesson": "One tweet can liquidate you. Position size accordingly.",
+    "badge": "🔥",
+    "proof": null
+  },
+  {
+    "name": "@wojak_irl",
+    "amount": 67420,
+    "currency": "USD",
+    "asset": "Various Shitcoins",
+    "year": 2023,
+    "story": "Ape'd into 47 different memecoins. PEPE, WOJAK, BOBO, MUMU. All rugged or went to zero. Except the one I sold early.",
+    "lesson": "If the contract is unverified and liquidity is unlocked, you ARE the exit liquidity.",
+    "badge": "🎰",
+    "proof": null
+  },
+  {
+    "name": "@paper_hands_pete",
+    "amount": 45000,
+    "currency": "USD",
+    "asset": "850 BTC",
+    "year": 2013,
+    "story": "Sold 850 BTC at $53 each ($45k total) to buy a used Honda Civic. That BTC would be worth $57 million today. I still have the Civic.",
+    "lesson": "Never sell. Or always sell. I still don't know.",
+    "badge": "😭",
+    "proof": null
+  },
+  {
+    "name": "@timing_the_market",
+    "amount": 34000,
+    "currency": "USD",
+    "asset": "SPY 0DTE Puts",
+    "year": 2024,
+    "story": "Bought puts on Monday. Market ripped. Bought more puts Tuesday. Ripped again. By Friday I had nothing and SPY was at ATH.",
+    "lesson": "0DTE options are donations to market makers.",
+    "badge": "⏰",
+    "proof": null
+  },
+  {
+    "name": "@trust_me_bro",
+    "amount": 28500,
+    "currency": "USD",
+    "asset": "SafeMoonElonCumRocket",
+    "year": 2021,
+    "story": "TikToker said 1000x easy. Bought $28k worth. Devs pulled liquidity 3 hours later. Contract had no sell function.",
+    "lesson": "If you can't read the contract, you can't trust the contract.",
+    "badge": "🧹",
+    "proof": null
+  }
+]

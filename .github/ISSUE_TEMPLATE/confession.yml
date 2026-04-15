@@ -1,0 +1,99 @@
+name: "💀 Confess Your L"
+description: Add your trading loss to the Hall of Fame
+title: "confession: "
+labels: ["confession", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Welcome to the confessional, anon.
+        Your loss will be immortalized in the blockchain of shame (this repo).
+
+  - type: input
+    id: name
+    attributes:
+      label: Your Handle
+      description: Twitter/Discord/Reddit username (or stay anon)
+      placeholder: "@degen_trader_69"
+    validations:
+      required: true
+
+  - type: input
+    id: amount
+    attributes:
+      label: Amount Lost (USD)
+      description: Be honest. We don't judge. Much.
+      placeholder: "69420"
+    validations:
+      required: true
+
+  - type: input
+    id: asset
+    attributes:
+      label: What did you lose it on?
+      description: Coin, token, leverage position, etc.
+      placeholder: "3x LUNA Long"
+    validations:
+      required: true
+
+  - type: input
+    id: year
+    attributes:
+      label: Year
+      placeholder: "2024"
+    validations:
+      required: true
+
+  - type: textarea
+    id: story
+    attributes:
+      label: The Story
+      description: What happened? (Max 280 chars - tweet length)
+      placeholder: "I bought the top, then bought the dip, then the dip kept dipping..."
+    validations:
+      required: true
+
+  - type: input
+    id: lesson
+    attributes:
+      label: Lesson Learned
+      description: What wisdom did this L buy you?
+      placeholder: "Never trust a coin with 'Safe' in the name"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: badge
+    attributes:
+      label: Badge
+      description: Pick your shame badge
+      options:
+        - "💀 Protocol Death (LUNA, FTT, etc.)"
+        - "🔥 Liquidated"
+        - "📉 Buy High Sell Low"
+        - "💎 Diamond Handed to Zero"
+        - "🧹 Rug Pulled"
+        - "⏰ Terrible Timing"
+        - "🎰 Gambled on Shitcoins"
+        - "😭 Sold Too Early"
+        - "🏦 Exchange Collapse"
+        - "🔐 Lost Keys/Access"
+    validations:
+      required: true
+
+  - type: input
+    id: proof
+    attributes:
+      label: Proof (Optional)
+      description: Link to transaction, screenshot, etc.
+      placeholder: "https://etherscan.io/tx/..."
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirmation
+      options:
+        - label: This is a real loss (not fabricated for clout)
+          required: true
+        - label: I accept that my L will be publicly displayed
+          required: true
